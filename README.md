@@ -1,16 +1,57 @@
-# Breakout Radar — Global Search Trend Discovery & AI Research Hub
+# Breakout Radar — Free Google Trends Breakout API, Remote MCP Server & AI Research Hub
 
-[![Live Radar](https://img.shields.io/badge/Live%20Radar-www.qyqr.site-0f62fe?style=flat-square)](https://www.qyqr.site)
-[![Free Tools](https://img.shields.io/badge/Free%20Tools-5%20Interactive%20Apps-10b981?style=flat-square)](https://www.qyqr.site/tools)
+[![Live Radar](https://img.shields.io/badge/Live%20Radar-www.qyqr.site-0f62fe?style=flat-square)](https://www.qyqr.site/en)
+[![Remote MCP](https://img.shields.io/badge/Remote%20MCP-No%20API%20Key-0ea5e9?style=flat-square)](https://www.qyqr.site/en/developers)
+[![Free JSON API](https://img.shields.io/badge/Free%20JSON%20API-OpenAPI%203.1-14b8a6?style=flat-square)](https://www.qyqr.site/openapi.json)
+[![Free Tools](https://img.shields.io/badge/Free%20Tools-70%2B%20Live%20Apps-10b981?style=flat-square)](https://www.qyqr.site/tools)
 [![SEO & GEO Hub](https://img.shields.io/badge/Research%20Hub-seo.qyqr.site-6366f1?style=flat-square)](https://seo.qyqr.site/en/)
 
-**Breakout Radar** is an automated global search intelligence platform that monitors 7-day Google Trends Breakout surges across 16 major markets, evaluates micro-tool & domain opportunities, and publishes bilingual (English / Chinese) trend research guides and daily video briefings.
+**Breakout Radar** is a free, zero-API-key **Google Trends Breakout tracker, public JSON API, and Remote MCP server** monitoring 7-day search surges (+500% / +1,000%) across 16 global markets (`US, GB, CA, AU, DE, FR, IT, JP, KR, IN, ID, BR, MX, PK, BD, NG`), paired with 70+ live browser micro-tools and a 24h bilingual AI SEO & GEO research hub.
 
-> **Live Links**
-> - **Global Breakout Radar**: https://www.qyqr.site ([English](https://www.qyqr.site/en))
-> - **Free Interactive Micro-Tools**: https://www.qyqr.site/tools
-> - **Bilingual Trend & SEO Research Hub**: https://seo.qyqr.site ([English](https://seo.qyqr.site/en/))
-> - **Daily Video Briefings (YouTube)**: https://www.youtube.com/@eezzp
+> **Live Links & Machine-Readable Endpoints (CC BY 4.0 · $0 · No Key)**
+> - **Free API & Remote MCP Docs**: https://www.qyqr.site/en/developers ([中文文档](https://www.qyqr.site/developers))
+> - **Remote MCP Endpoint**: `https://www.qyqr.site/mcp` ([Discovery Manifest](https://www.qyqr.site/.well-known/mcp.json))
+> - **Live JSON Feed & OpenAPI**: https://www.qyqr.site/api/geo/feed.json · [OpenAPI 3.1](https://www.qyqr.site/openapi.json) · [llms.txt](https://www.qyqr.site/llms.txt)
+> - **Global Breakout Radar**: https://www.qyqr.site ([English](https://www.qyqr.site/en)) · **Free Tools**: https://www.qyqr.site/tools
+> - **Bilingual Trend & GEO Research Hub**: https://seo.qyqr.site/en/ ([中文版](https://seo.qyqr.site/)) · **YouTube**: https://www.youtube.com/@eezzp
+
+---
+
+## Quick Start: Connect Remote MCP Server (Zero Key)
+
+Add Breakout to **Claude Desktop, Cursor, Windsurf, or any MCP-compatible AI agent**:
+
+```json
+{
+  "mcpServers": {
+    "breakout": {
+      "url": "https://www.qyqr.site/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}
+```
+
+**Public Read-Only MCP Tools (`$0`, no auth):**
+- `get_breakout_trends` — Filter latest +500% / +1,000% rising Google Trends by `region` (16 markets), `growth`, `hideNews`, and `limit`.
+- `get_trend_detail` — Get regional surge breakdown, volume floor, related rising queries, and bilingual summary for any archived term.
+- `list_free_tools` — Search 70+ published zero-login interactive calculators, checklists, and guides.
+- `breakout_sync_status` — Inspect snapshot date, collection timestamp, and 16-market coverage count.
+
+### Quick Start: Free Public JSON API (`curl`)
+
+```bash
+# 1) Fetch structured 16-market breakout trends + live tools JSON feed
+curl -s "https://www.qyqr.site/api/geo/feed.json" | jq '.topTrends[:5]'
+
+# 2) Query +1,000% non-news rising terms directly via REST
+curl -s "https://www.qyqr.site/api/board?hideNews=1&growth=1000&sort=volume&dir=desc"
+
+# 3) Call Remote MCP over plain HTTP JSON-RPC 2.0
+curl -s -X POST "https://www.qyqr.site/mcp" \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_breakout_trends","arguments":{"region":"US","growth":1000,"limit":5}}}'
+```
 
 ---
 
