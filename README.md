@@ -89,8 +89,9 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [christmas 2026](https://www.qyqr.site/trend/christmas%202026) | 13 | 1000%+ |
 | [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 11 | 1000%+ |
-| [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
+| [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 3 | 1000%+ |
 | [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
 | [natal](https://www.qyqr.site/trend/natal) | 1 | 1000%+ |
 | [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
@@ -98,12 +99,12 @@ Built directly from emerging search demand—no account required, runs directly 
 | [clint eastwood scott eastwood](https://www.qyqr.site/trend/clint%20eastwood%20scott%20eastwood) | 1 | 1000%+ |
 | [merry christmas](https://www.qyqr.site/trend/merry%20christmas) | 4 | 1000%+ |
 | [king movie collection](https://www.qyqr.site/trend/king%20movie%20collection) | 1 | 1000%+ |
-| [京成押上線](https://www.qyqr.site/trend/%E4%BA%AC%E6%88%90%E6%8A%BC%E4%B8%8A%E7%B7%9A) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [PlayStation 安全警告自查：PS5 账号保护与通行密钥](https://www.qyqr.site/tools/playstation-security-warning-ps5) |
 | [Claude Code 上手指南：用法、代码自测与订阅档位对照](https://www.qyqr.site/tools/claude-code) |
 | [Galaxy S27 Pro 参数爆料对比](https://www.qyqr.site/tools/galaxy-s27-pro-specs-leak) |
 | [苹果紧急安全更新：iPhone、iPad 与 Mac 自查与修复清单](https://www.qyqr.site/tools/apple-emergency-iphone-security-update) |
@@ -115,9 +116,8 @@ Built directly from emerging search demand—no account required, runs directly 
 | [假期出行网络安全清单（澳洲版）](https://www.qyqr.site/tools/holiday-cyber-security-travel-tips) |
 | [AI 漫画工坊：从分镜到写植与发布](https://www.qyqr.site/tools/ai-69e09886) |
 | [澳洲银行账户防AI网络攻击：储户行动指南](https://www.qyqr.site/tools/ai-cyberattacks-australian-banking-sector) |
-| [Merz 增值税上调至 21%：家庭多花多少钱？](https://www.qyqr.site/tools/merz-mehrwertsteuererh-hung-4c1b9bbc) |
 
-[Browse all 71 live tools →](https://www.qyqr.site/tools)
+[Browse all 72 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
