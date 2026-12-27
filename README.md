@@ -83,22 +83,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-27
+## Daily Snapshot — 2026-12-28
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [stores open near me](https://www.qyqr.site/trend/stores%20open%20near%20me) | 1 | 1000%+ |
-| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 11 | 1000%+ |
+| [christmas 2026](https://www.qyqr.site/trend/christmas%202026) | 13 | 1000%+ |
+| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 12 | 1000%+ |
 | [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
 | [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
+| [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
 | [natal](https://www.qyqr.site/trend/natal) | 1 | 1000%+ |
+| [clint eastwood movies](https://www.qyqr.site/trend/clint%20eastwood%20movies) | 2 | 1000%+ |
 | [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
 | [king movie collection](https://www.qyqr.site/trend/king%20movie%20collection) | 1 | 1000%+ |
-| [크리스마스](https://www.qyqr.site/trend/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4) | 1 | 1000%+ |
-| [dann sind wir helden](https://www.qyqr.site/trend/dann%20sind%20wir%20helden) | 1 | 1000%+ |
-| [clint eastwood scott eastwood](https://www.qyqr.site/trend/clint%20eastwood%20scott%20eastwood) | 1 | 1000%+ |
+| [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -134,10 +134,10 @@ Built directly from emerging search demand—no account required, runs directly 
 | Target query | Resources |
 | --- | --- |
 | santa tracker | [Live Tool / Radar](https://www.qyqr.site/tools/santa-tracker) · [Deep Dive](https://seo.qyqr.site/en/guides/santa-tracker-live-christmas-eve-a544ded7aeab) · [YouTube](https://youtu.be/CWFTVZMYZyA) |
-| claude opus 5.6 | [Live Tool / Radar](https://www.qyqr.site/tools/claude-opus-5-6-e5f0cea1) · [Deep Dive](https://seo.qyqr.site/en/guides/claude-opus-5-6-guide-9cd31747f5ce) |
+| claude opus 5.6 | [Live Tool / Radar](https://www.qyqr.site/tools/claude-opus-5-6-e5f0cea1) · [Deep Dive](https://seo.qyqr.site/en/guides/claude-opus-5-6-guide-9cd31747f5ce) · [YouTube](https://youtu.be/-TK0_xJ5jXw) |
 | us housing market mortgage rates | [Live Tool / Radar](https://www.qyqr.site/tools/us-housing-market-mortgage-rates) · [Deep Dive](https://seo.qyqr.site/en/guides/us-housing-mortgage-rate-scenarios-84ca64009c76) |
 
-Explore: [Daily Digest (2026-12-27)](https://seo.qyqr.site/en/digest/2026-12-27) · [中文日报](https://seo.qyqr.site/digest/2026-12-27) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
+Explore: [Daily Digest (2026-12-28)](https://seo.qyqr.site/en/digest/2026-12-28) · [中文日报](https://seo.qyqr.site/digest/2026-12-28) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
