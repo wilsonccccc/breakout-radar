@@ -26,6 +26,12 @@ jobs:
           MAIN_FALLBACK_ORIGIN: ${{ secrets.MAIN_FALLBACK_ORIGIN }}
           SEO_FALLBACK_ORIGIN: ${{ vars.SEO_FALLBACK_ORIGIN || secrets.SEO_FALLBACK_ORIGIN }}
         run: node scripts/update-readme.mjs
+      - name: Relay IndexNow to Bing from GitHub Actions IP
+        continue-on-error: true
+        env:
+          MAIN_FALLBACK_ORIGIN: ${{ secrets.MAIN_FALLBACK_ORIGIN }}
+          SEO_FALLBACK_ORIGIN: ${{ vars.SEO_FALLBACK_ORIGIN || secrets.SEO_FALLBACK_ORIGIN }}
+        run: node scripts/ping-indexnow.mjs
       - name: Commit and push changes
         run: |
           if git diff --quiet -- README.md; then
