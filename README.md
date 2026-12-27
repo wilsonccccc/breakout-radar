@@ -89,21 +89,24 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [christmas 2026](https://www.qyqr.site/trend/christmas%202026) | 13 | 1000%+ |
+| [stores open near me](https://www.qyqr.site/trend/stores%20open%20near%20me) | 1 | 1000%+ |
 | [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 11 | 1000%+ |
-| [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 3 | 1000%+ |
+| [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
 | [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
 | [natal](https://www.qyqr.site/trend/natal) | 1 | 1000%+ |
 | [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
-| [크리스마스](https://www.qyqr.site/trend/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4) | 1 | 1000%+ |
-| [clint eastwood scott eastwood](https://www.qyqr.site/trend/clint%20eastwood%20scott%20eastwood) | 1 | 1000%+ |
-| [merry christmas](https://www.qyqr.site/trend/merry%20christmas) | 4 | 1000%+ |
 | [king movie collection](https://www.qyqr.site/trend/king%20movie%20collection) | 1 | 1000%+ |
+| [크리스마스](https://www.qyqr.site/trend/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4) | 1 | 1000%+ |
+| [dann sind wir helden](https://www.qyqr.site/trend/dann%20sind%20wir%20helden) | 1 | 1000%+ |
+| [clint eastwood scott eastwood](https://www.qyqr.site/trend/clint%20eastwood%20scott%20eastwood) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [加拿大银行中断与网络威胁应急指南](https://www.qyqr.site/tools/canadian-banking-outages-cybersecurity-threats) |
+| [巴基斯坦证券交易所（PSX）近况与 KSE-100 点位梳理](https://www.qyqr.site/tools/pakistan-stock-exchange) |
+| [Rogers 数据泄露自查指南](https://www.qyqr.site/tools/rogers-security-breach) |
 | [PlayStation 安全警告自查：PS5 账号保护与通行密钥](https://www.qyqr.site/tools/playstation-security-warning-ps5) |
 | [Claude Code 上手指南：用法、代码自测与订阅档位对照](https://www.qyqr.site/tools/claude-code) |
 | [Galaxy S27 Pro 参数爆料对比](https://www.qyqr.site/tools/galaxy-s27-pro-specs-leak) |
@@ -113,21 +116,18 @@ Built directly from emerging search demand—no account required, runs directly 
 | [WhatsApp 抗量子加密：要不要开启、支持哪些平台](https://www.qyqr.site/tools/whatsapp-post-quantum-encryption) |
 | [巴基斯坦 2026年12月24日黄金价格换算](https://www.qyqr.site/tools/24-december-2026-gold-rate) |
 | [Universal Credit 2027年4月标准额涨额速查](https://www.qyqr.site/tools/universal-credit-2027-payment-increases) |
-| [假期出行网络安全清单（澳洲版）](https://www.qyqr.site/tools/holiday-cyber-security-travel-tips) |
-| [AI 漫画工坊：从分镜到写植与发布](https://www.qyqr.site/tools/ai-69e09886) |
-| [澳洲银行账户防AI网络攻击：储户行动指南](https://www.qyqr.site/tools/ai-cyberattacks-australian-banking-sector) |
 
-[Browse all 72 live tools →](https://www.qyqr.site/tools)
+[Browse all 75 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Canadian banking outages: 3-step cyber threat playbook](https://seo.qyqr.site/en/guides/canadian-banking-outages-cyber-threats-d0a29a6066be) | 加拿大银行中断+网络威胁：3步应急指南 |
+| [PS5 Security Warning: 3 Checks to Protect Your Account](https://seo.qyqr.site/en/guides/ps5-security-warning-checklist-e3cc2cb58577) | PS5 安全警告：3 步自查邮件与账号，守住你的 PlayStation 钱包 |
 | [Tesla Model 3 France: 3-Step Range and Charging Guide](https://seo.qyqr.site/en/guides/tesla-model-3-france-guide-2c25dead1838) | Tesla Model 3法国选购：3步对照续航与充电 |
 | [Dec 24, 2026 Gold Rate: Pakistan Converter Tool](https://seo.qyqr.site/en/guides/dec-24-2026-gold-rate-pakistan-93c5ef24f1cd) | 2026年12月24日金价查询：巴基斯坦换算工具 |
 | [Universal Credit 2027 Payment Increase: What to Expect](https://seo.qyqr.site/en/guides/universal-credit-2027-payment-increase-3c64d52ac65c) | 2027 Universal Credit涨多少？英国4月标准额速查 |
-| [Holiday Cyber Security Travel Tips: 3-Stage Checklist](https://seo.qyqr.site/en/guides/holiday-cyber-security-travel-tips-0560d012b912) | 假期出行网络安全清单：澳洲版行前途中返程3阶段自查 |
-| [AI Manga in 5 Steps: From Storyboard to Lettering and Release](https://seo.qyqr.site/en/guides/ai-manga-five-step-workflow-11a161496102) | AI 漫画五步法：从分镜到写植发布，工具这样选 |
 
 ### Rising Search Opportunities & Multi-Surface Matrix
 
