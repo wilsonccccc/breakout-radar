@@ -88,13 +88,15 @@ export function renderSnapshotSection({ board, tools, guides = [], opportunities
     const slug = publicSegment(tool?.slug);
     if (!slug || !hasText(tool.title) || (tool.status && tool.status !== 'published')) return [];
     const ts = Date.parse(tool.publishedAt || tool.updatedAt || '') || 0;
-    return [{ slug, title: tool.title, ts }];
+    const enTitle = hasText(tool.i18n?.en?.title) ? tool.i18n.en.title : '';
+    return [{ slug, title: tool.title, enTitle, ts }];
   });
   const orderedTools = publishedTools.some(t => t.ts > 0)
     ? [...publishedTools].sort((a, b) => b.ts - a.ts)
     : publishedTools;
   const toolRows = orderedTools.slice(0, TOOL_LIMIT).map(tool => [
-    publicLink(tool.title, MAIN_PUBLIC_ORIGIN, '/tools/', tool.slug),
+    publicLink(tool.title, MAIN_PUBLIC_ORIGIN, '/tools/', tool.slug) + ' · ' +
+    publicLink(tool.enTitle || 'English', MAIN_PUBLIC_ORIGIN, '/en/tools/', tool.slug),
   ]);
 
   const guideRows = guides
@@ -123,9 +125,9 @@ export function renderSnapshotSection({ board, tools, guides = [], opportunities
 
   const toolSection = toolRows.length
     ? renderTable(['Tool'], toolRows) + (orderedTools.length > TOOL_LIMIT
-      ? `\n\n[Browse all ${orderedTools.length} live tools →](${MAIN_PUBLIC_ORIGIN}/tools)`
+      ? `\n\n[Browse all ${orderedTools.length} live tools (EN)](${MAIN_PUBLIC_ORIGIN}/en/tools) · [中文全部工具](${MAIN_PUBLIC_ORIGIN}/tools)`
       : '')
-    : `[Browse free tools](${MAIN_PUBLIC_ORIGIN}/tools)`;
+    : `[Browse free tools](${MAIN_PUBLIC_ORIGIN}/en/tools)`;
 
   const sections = [
     `## Daily Snapshot — ${escapeCell(board.day)}`,
@@ -145,7 +147,7 @@ export function renderSnapshotSection({ board, tools, guides = [], opportunities
   }
   const safeDay = DATE_PATTERN.test(board.day) ? board.day : '';
   sections.push(
-    `Explore: ${safeDay ? `[Daily Digest (${safeDay})](${SEO_PUBLIC_ORIGIN}/en/digest/${safeDay}) · [中文日报](${SEO_PUBLIC_ORIGIN}/digest/${safeDay}) · ` : ''}[All Tools](${MAIN_PUBLIC_ORIGIN}/tools) · [Trend Studio](${MAIN_PUBLIC_ORIGIN}/studio)`
+    `Explore: ${safeDay ? `[Daily Digest (${safeDay})](${SEO_PUBLIC_ORIGIN}/en/digest/${safeDay}) · [中文日报](${SEO_PUBLIC_ORIGIN}/digest/${safeDay}) · ` : ''}[Free API & MCP](${MAIN_PUBLIC_ORIGIN}/en/developers) · [All Tools (EN)](${MAIN_PUBLIC_ORIGIN}/en/tools) · [Trend Studio](${MAIN_PUBLIC_ORIGIN}/en/studio)`
   );
   return sections.join('\n\n');
 }
