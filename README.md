@@ -83,51 +83,51 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-28
+## Daily Snapshot — 2026-12-29
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 12 | 1000%+ |
 | [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
-| [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
 | [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
+| [clint eastwood movies](https://www.qyqr.site/trend/clint%20eastwood%20movies) | 1 | 1000%+ |
 | [king movie collection](https://www.qyqr.site/trend/king%20movie%20collection) | 1 | 1000%+ |
-| [hank williams jr.](https://www.qyqr.site/trend/hank%20williams%20jr.) | 2 | 1000%+ |
+| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 11 | 1000%+ |
+| [joy valentin](https://www.qyqr.site/trend/joy%20valentin) | 1 | 1000%+ |
 | [judith lefeber](https://www.qyqr.site/trend/judith%20lefeber) | 1 | 1000%+ |
 | [harry potter serie](https://www.qyqr.site/trend/harry%20potter%20serie) | 2 | 1000%+ |
 | [cliff booth](https://www.qyqr.site/trend/cliff%20booth) | 1 | 1000%+ |
-| [paul anka](https://www.qyqr.site/trend/paul%20anka) | 2 | 1000%+ |
+| [sur la route de madison](https://www.qyqr.site/trend/sur%20la%20route%20de%20madison) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [大模型 Token 计数器与上下文窗口测算器](https://www.qyqr.site/tools/llm-token-counter) · [LLM Token Counter &amp; Context Window Estimator](https://www.qyqr.site/en/tools/llm-token-counter) |
+| [Cron 定时任务表达式生成器与执行时间预览](https://www.qyqr.site/tools/cron-expression-builder) · [Cron Expression Generator &amp; Next 5 Runs Preview](https://www.qyqr.site/en/tools/cron-expression-builder) |
+| [JSON 在线格式化、压缩、校验与路径查询台](https://www.qyqr.site/tools/json-formatter-validator) · [JSON Formatter, Validator, Minifier &amp; Key Path Inspector](https://www.qyqr.site/en/tools/json-formatter-validator) |
+| [正则表达式在线测试器、捕获组解析与模板库](https://www.qyqr.site/tools/regex-tester-playground) · [Regex Tester, Capture Group Inspector &amp; Cheat Sheet](https://www.qyqr.site/en/tools/regex-tester-playground) |
+| [复利投资与定投收益计算器（含通胀购买力折算）](https://www.qyqr.site/tools/compound-interest-calculator) · [Compound Interest &amp; DCA Investment Calculator (Inflation-Adjusted)](https://www.qyqr.site/en/tools/compound-interest-calculator) |
+| [JWT 令牌本地解码、声明解析与过期状态检查器](https://www.qyqr.site/tools/jwt-decoder-inspector) · [JWT Decoder, Claims Inspector &amp; Security Audit Tool](https://www.qyqr.site/en/tools/jwt-decoder-inspector) |
 | [Mistral AI 网络安全事件：Vibe 临时沙箱访问](https://www.qyqr.site/tools/cyberattaque-mistral-ai) · [Mistral AI Cybersecurity Incident: Vibe Temporary Sandbox Access](https://www.qyqr.site/en/tools/cyberattaque-mistral-ai) |
 | [iPhone 安全漏洞核对与自查](https://www.qyqr.site/tools/apple-iphone-security-breach) · [iPhone Security Vulnerability Check and Self-Inspection](https://www.qyqr.site/en/tools/apple-iphone-security-breach) |
 | [比特币 2027 年价格预测对比台](https://www.qyqr.site/tools/bitcoin-prognose-2027) · [Bitcoin 2027 Price Forecast Comparison Bench](https://www.qyqr.site/en/tools/bitcoin-prognose-2027) |
 | [NNPC 汽油降价 N31：阿布贾油价与省油计算](https://www.qyqr.site/tools/nnpc-lowers-fuel-cost-n31) · [NNPC Petrol Price Cut of N31: Abuja Prices and Fuel Savings Calculator](https://www.qyqr.site/en/tools/nnpc-lowers-fuel-cost-n31) |
 | [医生用AI安全吗？澳大利亚就诊者与诊所的实用指南](https://www.qyqr.site/tools/doctors-ai) · [Is It Safe for Doctors to Use AI? A Practical Guide for Australian Patients and Clinics](https://www.qyqr.site/en/tools/doctors-ai) |
 | [德国工资税（Lohnsteuer）月净收入对比](https://www.qyqr.site/tools/lohnsteuer) · [German Payroll Tax (Lohnsteuer) Monthly Net Income Comparison](https://www.qyqr.site/en/tools/lohnsteuer) |
-| [加拿大银行中断与网络威胁应急指南](https://www.qyqr.site/tools/canadian-banking-outages-cybersecurity-threats) · [Canada Banking Outages and Cyber Threat Emergency Guide](https://www.qyqr.site/en/tools/canadian-banking-outages-cybersecurity-threats) |
-| [巴基斯坦证券交易所（PSX）近况与 KSE-100 点位梳理](https://www.qyqr.site/tools/pakistan-stock-exchange) · [Pakistan Stock Exchange (PSX) Recent Developments and KSE-100 Levels Overview](https://www.qyqr.site/en/tools/pakistan-stock-exchange) |
-| [Rogers 数据泄露自查指南](https://www.qyqr.site/tools/rogers-security-breach) · [Rogers Data Breach Self-Check Guide](https://www.qyqr.site/en/tools/rogers-security-breach) |
-| [PlayStation 安全警告自查：PS5 账号保护与通行密钥](https://www.qyqr.site/tools/playstation-security-warning-ps5) · [PlayStation Security Warning Self-Check: PS5 Account Protection and Passkeys](https://www.qyqr.site/en/tools/playstation-security-warning-ps5) |
-| [Claude Code 上手指南：用法、代码自测与订阅档位对照](https://www.qyqr.site/tools/claude-code) · [Claude Code Getting Started Guide: Usage, Code Self-Testing, and Subscription Tier Comparison](https://www.qyqr.site/en/tools/claude-code) |
-| [Galaxy S27 Pro 参数爆料对比](https://www.qyqr.site/tools/galaxy-s27-pro-specs-leak) · [Galaxy S27 Pro Specs Leak Comparison](https://www.qyqr.site/en/tools/galaxy-s27-pro-specs-leak) |
 
-[Browse all 81 live tools (EN)](https://www.qyqr.site/en/tools) · [中文全部工具](https://www.qyqr.site/tools)
+[Browse all 87 live tools (EN)](https://www.qyqr.site/en/tools) · [中文全部工具](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
-| [Mistral AI Cyberattack Search Spikes 1000% in France](https://seo.qyqr.site/en/guides/mistral-ai-cyberattack-france-2767569108e6) | 「cyberattaque mistral ai」搜索飙升1000%，法国AI巨头安全风波引关注 |
-| [iPhone Security Breach: 3 Steps to Verify Claims](https://seo.qyqr.site/en/guides/iphone-security-breach-verify-steps-5c0421b9bc52) | iPhone安全漏洞怎么查？3步分清已确认与仅声称 |
-| [Bitcoin 2027 Price Forecast: 3 Sources Compared](https://seo.qyqr.site/en/guides/bitcoin-2027-price-forecast-compared-7864f2a2d6c3) | 比特币2027年价格预测：3大来源对比 |
-| [NNPC Cuts Petrol Price by N31, N110 in 3 Weeks](https://seo.qyqr.site/en/guides/nnpc-petrol-price-cut-n31-3ac2eac66796) | NNPC 再降汽油价 N31，三周累计 N110 |
-| [Germany's Lohnsteuer Searches Surge 1000%: Calculate Your Net Pay](https://seo.qyqr.site/en/guides/germany-lohnsteuer-net-pay-guide-ec3e0d9ba942) | 德国工资税搜索暴涨1000%，用这招算清税后到手工资 |
+| [JWT Decoder Inspector: 3 Steps to Decode Locally](https://seo.qyqr.site/en/guides/jwt-decoder-inspector-guide-fc7602af5875) | JWT 解码器检查器：3步本地解码并查过期 |
+| [JSON Formatter Validator: 3 Pain Points Solved](https://seo.qyqr.site/en/guides/json-formatter-validator-local-3b0e401af563) | JSON 格式化校验工具：3大痛点一键解决 |
+| [LLM Token Counter: Size GPT-4o, Claude &amp; DeepSeek Prompts in 3 Seconds](https://seo.qyqr.site/en/guides/llm-token-counter-guide-0e795af932e6) | LLM Token 计数器：3 秒算清 GPT-4o、Claude 与 DeepSeek 的上下文占用 |
+| [Cron Expression Generator: 5 Steps to Schedule &amp; GitHub](https://seo.qyqr.site/en/guides/cron-expression-generator-5-steps-f1c0a28147ec) | Cron 表达式生成器：5 步搞定定时任务与 GitHub 自动换算 |
+| [Compound Interest Calculator: 3 Steps to Real Returns](https://seo.qyqr.site/en/guides/compound-interest-calculator-guide-3d49d4388b3f) | 复利计算器怎么算？3步看懂定投与通胀真实收益 |
 
 ### Rising Search Opportunities & Multi-Surface Matrix
 
@@ -135,9 +135,9 @@ Built directly from emerging search demand—no account required, runs directly 
 | --- | --- |
 | santa tracker | [Live Tool / Radar](https://www.qyqr.site/tools/santa-tracker) · [Deep Dive](https://seo.qyqr.site/en/guides/santa-tracker-live-christmas-eve-a544ded7aeab) · [YouTube](https://youtu.be/CWFTVZMYZyA) |
 | claude opus 5.6 | [Live Tool / Radar](https://www.qyqr.site/tools/claude-opus-5-6-e5f0cea1) · [Deep Dive](https://seo.qyqr.site/en/guides/claude-opus-5-6-guide-9cd31747f5ce) · [YouTube](https://youtu.be/-TK0_xJ5jXw) |
-| us housing market mortgage rates | [Live Tool / Radar](https://www.qyqr.site/tools/us-housing-market-mortgage-rates) · [Deep Dive](https://seo.qyqr.site/en/guides/us-housing-mortgage-rate-scenarios-84ca64009c76) |
+| us housing market mortgage rates | [Live Tool / Radar](https://www.qyqr.site/tools/us-housing-market-mortgage-rates) · [Deep Dive](https://seo.qyqr.site/en/guides/us-housing-mortgage-rate-scenarios-84ca64009c76) · [YouTube](https://youtu.be/5-vlF33g6Ac) |
 
-Explore: [Daily Digest (2026-12-28)](https://seo.qyqr.site/en/digest/2026-12-28) · [中文日报](https://seo.qyqr.site/digest/2026-12-28) · [Free API & MCP](https://www.qyqr.site/en/developers) · [All Tools (EN)](https://www.qyqr.site/en/tools) · [Trend Studio](https://www.qyqr.site/en/studio)
+Explore: [Daily Digest (2026-12-29)](https://seo.qyqr.site/en/digest/2026-12-29) · [中文日报](https://seo.qyqr.site/digest/2026-12-29) · [Free API & MCP](https://www.qyqr.site/en/developers) · [All Tools (EN)](https://www.qyqr.site/en/tools) · [Trend Studio](https://www.qyqr.site/en/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
