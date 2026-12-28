@@ -89,45 +89,45 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [christmas 2026](https://www.qyqr.site/trend/christmas%202026) | 13 | 1000%+ |
 | [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 12 | 1000%+ |
 | [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
 | [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
 | [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
-| [natal](https://www.qyqr.site/trend/natal) | 1 | 1000%+ |
-| [clint eastwood movies](https://www.qyqr.site/trend/clint%20eastwood%20movies) | 2 | 1000%+ |
-| [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
 | [king movie collection](https://www.qyqr.site/trend/king%20movie%20collection) | 1 | 1000%+ |
-| [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
+| [dann sind wir helden](https://www.qyqr.site/trend/dann%20sind%20wir%20helden) | 1 | 1000%+ |
+| [hank williams jr.](https://www.qyqr.site/trend/hank%20williams%20jr.) | 2 | 1000%+ |
+| [judith lefeber](https://www.qyqr.site/trend/judith%20lefeber) | 1 | 1000%+ |
+| [harry potter serie](https://www.qyqr.site/trend/harry%20potter%20serie) | 2 | 1000%+ |
+| [cliff booth](https://www.qyqr.site/trend/cliff%20booth) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [Mistral AI 网络安全事件：Vibe 临时沙箱访问](https://www.qyqr.site/tools/cyberattaque-mistral-ai) |
+| [iPhone 安全漏洞核对与自查](https://www.qyqr.site/tools/apple-iphone-security-breach) |
+| [比特币 2027 年价格预测对比台](https://www.qyqr.site/tools/bitcoin-prognose-2027) |
+| [NNPC 汽油降价 N31：阿布贾油价与省油计算](https://www.qyqr.site/tools/nnpc-lowers-fuel-cost-n31) |
+| [医生用AI安全吗？澳大利亚就诊者与诊所的实用指南](https://www.qyqr.site/tools/doctors-ai) |
+| [德国工资税（Lohnsteuer）月净收入对比](https://www.qyqr.site/tools/lohnsteuer) |
 | [加拿大银行中断与网络威胁应急指南](https://www.qyqr.site/tools/canadian-banking-outages-cybersecurity-threats) |
 | [巴基斯坦证券交易所（PSX）近况与 KSE-100 点位梳理](https://www.qyqr.site/tools/pakistan-stock-exchange) |
 | [Rogers 数据泄露自查指南](https://www.qyqr.site/tools/rogers-security-breach) |
 | [PlayStation 安全警告自查：PS5 账号保护与通行密钥](https://www.qyqr.site/tools/playstation-security-warning-ps5) |
 | [Claude Code 上手指南：用法、代码自测与订阅档位对照](https://www.qyqr.site/tools/claude-code) |
 | [Galaxy S27 Pro 参数爆料对比](https://www.qyqr.site/tools/galaxy-s27-pro-specs-leak) |
-| [苹果紧急安全更新：iPhone、iPad 与 Mac 自查与修复清单](https://www.qyqr.site/tools/apple-emergency-iphone-security-update) |
-| [Tesla Model 3 法国选购对照板](https://www.qyqr.site/tools/tesla-model-3) |
-| [Nothing Phone (4c) 价格与发布速览](https://www.qyqr.site/tools/nothing-phone-4c-price) |
-| [WhatsApp 抗量子加密：要不要开启、支持哪些平台](https://www.qyqr.site/tools/whatsapp-post-quantum-encryption) |
-| [巴基斯坦 2026年12月24日黄金价格换算](https://www.qyqr.site/tools/24-december-2026-gold-rate) |
-| [Universal Credit 2027年4月标准额涨额速查](https://www.qyqr.site/tools/universal-credit-2027-payment-increases) |
 
-[Browse all 75 live tools →](https://www.qyqr.site/tools)
+[Browse all 81 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
+| [iPhone Security Breach: 3 Steps to Verify Claims](https://seo.qyqr.site/en/guides/iphone-security-breach-verify-steps-5c0421b9bc52) | iPhone安全漏洞怎么查？3步分清已确认与仅声称 |
+| [Bitcoin 2027 Price Forecast: 3 Sources Compared](https://seo.qyqr.site/en/guides/bitcoin-2027-price-forecast-compared-7864f2a2d6c3) | 比特币2027年价格预测：3大来源对比 |
+| [NNPC Cuts Petrol Price by N31, N110 in 3 Weeks](https://seo.qyqr.site/en/guides/nnpc-petrol-price-cut-n31-3ac2eac66796) | NNPC 再降汽油价 N31，三周累计 N110 |
+| [Germany's Lohnsteuer Searches Surge 1000%: Calculate Your Net Pay](https://seo.qyqr.site/en/guides/germany-lohnsteuer-net-pay-guide-ec3e0d9ba942) | 德国工资税搜索暴涨1000%，用这招算清税后到手工资 |
 | [Canadian banking outages: 3-step cyber threat playbook](https://seo.qyqr.site/en/guides/canadian-banking-outages-cyber-threats-d0a29a6066be) | 加拿大银行中断+网络威胁：3步应急指南 |
-| [PS5 Security Warning: 3 Checks to Protect Your Account](https://seo.qyqr.site/en/guides/ps5-security-warning-checklist-e3cc2cb58577) | PS5 安全警告：3 步自查邮件与账号，守住你的 PlayStation 钱包 |
-| [Tesla Model 3 France: 3-Step Range and Charging Guide](https://seo.qyqr.site/en/guides/tesla-model-3-france-guide-2c25dead1838) | Tesla Model 3法国选购：3步对照续航与充电 |
-| [Dec 24, 2026 Gold Rate: Pakistan Converter Tool](https://seo.qyqr.site/en/guides/dec-24-2026-gold-rate-pakistan-93c5ef24f1cd) | 2026年12月24日金价查询：巴基斯坦换算工具 |
-| [Universal Credit 2027 Payment Increase: What to Expect](https://seo.qyqr.site/en/guides/universal-credit-2027-payment-increase-3c64d52ac65c) | 2027 Universal Credit涨多少？英国4月标准额速查 |
 
 ### Rising Search Opportunities & Multi-Surface Matrix
 
