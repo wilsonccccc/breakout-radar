@@ -3,10 +3,11 @@
 [![Live Radar](https://img.shields.io/badge/Live%20Radar-www.qyqr.site-0f62fe?style=flat-square)](https://www.qyqr.site/en)
 [![Remote MCP](https://img.shields.io/badge/Remote%20MCP-No%20API%20Key-0ea5e9?style=flat-square)](https://www.qyqr.site/en/developers)
 [![Free JSON API](https://img.shields.io/badge/Free%20JSON%20API-OpenAPI%203.1-14b8a6?style=flat-square)](https://www.qyqr.site/openapi.json)
-[![Free Tools](https://img.shields.io/badge/Free%20Tools-70%2B%20Live%20Apps-10b981?style=flat-square)](https://www.qyqr.site/tools)
-[![SEO & GEO Hub](https://img.shields.io/badge/Research%20Hub-seo.qyqr.site-6366f1?style=flat-square)](https://seo.qyqr.site/en/)
+[![Offline Dev Tools](https://img.shields.io/badge/Offline%20Tools-14%20Flagship%20Apps-10b981?style=flat-square)](https://www.qyqr.site/en/tools)
+[![Glama MCP](https://img.shields.io/badge/Glama-Verified%20MCP-8b5cf6?style=flat-square)](https://glama.ai/mcp/connectors/site.qyqr/breakout-global-trends-mcp)
+[![Research Hub](https://img.shields.io/badge/Research%20Hub-seo.qyqr.site-6366f1?style=flat-square)](https://seo.qyqr.site/en/)
 
-**Breakout Radar** is a free, zero-API-key **Google Trends Breakout tracker, public JSON API, and Remote MCP server** monitoring 7-day search surges (+500% / +1,000%) across 16 global markets (`US, GB, CA, AU, DE, FR, IT, JP, KR, IN, ID, BR, MX, PK, BD, NG`), paired with 70+ live browser micro-tools and a 24h bilingual AI SEO & GEO research hub.
+**Breakout Radar** is a free, zero-API-key **Google Trends Breakout tracker, public JSON API, and Remote MCP server** monitoring 7-day search surges (+500% / +1,000%) across 16 global markets (`US, GB, CA, AU, DE, FR, IT, JP, KR, IN, ID, BR, MX, PK, BD, NG`), paired with **14 handcrafted, zero-login, network-isolated offline browser developer & finance tools** and a bilingual SEO & AI GEO research hub.
 
 > **Live Links & Machine-Readable Endpoints (CC BY 4.0 · $0 · No Key)**
 > - **Free API & Remote MCP Docs**: https://www.qyqr.site/en/developers ([中文文档](https://www.qyqr.site/developers))
@@ -35,7 +36,7 @@ Add Breakout to **Claude Desktop, Cursor, Windsurf, or any MCP-compatible AI age
 **Public Read-Only MCP Tools (`$0`, no auth):**
 - `get_breakout_trends` — Filter latest +500% / +1,000% rising Google Trends by `region` (16 markets), `growth`, `hideNews`, and `limit`.
 - `get_trend_detail` — Get regional surge breakdown, volume floor, related rising queries, and bilingual summary for any archived term.
-- `list_free_tools` — Search 70+ published zero-login interactive calculators, checklists, and guides.
+- `list_free_tools` — Search Breakout's curated zero-login offline developer, AI, SEO, and finance calculators & guides.
 - `breakout_sync_status` — Inspect snapshot date, collection timestamp, and 16-market coverage count.
 
 ### Quick Start: Free Public JSON API (`curl`)
@@ -62,13 +63,25 @@ curl -s -X POST "https://www.qyqr.site/mcp" \
 - Identifies cross-market resonance terms spiking simultaneously in multiple countries.
 - Pairs trend discovery with live **11-TLD RDAP domain availability checks** and structured demand evaluation.
 
-### 2. Free Zero-Login Interactive Tools (`www.qyqr.site/tools`)
-Built directly from emerging search demand—no account required, runs directly in the browser:
-- [AI API Token Cost Calculator](https://www.qyqr.site/tools/ai-api-token-cost-calculator) — Estimate and compare LLM API token costs across models and workloads ([EN](https://www.qyqr.site/en/tools/ai-api-token-cost-calculator)).
-- [SEO Domain Opportunity Scorer](https://www.qyqr.site/tools/seo-domain-opportunity-scorer) — Score domain candidates across commercial intent, length, and extension fit ([EN](https://www.qyqr.site/en/tools/seo-domain-opportunity-scorer)).
-- [SaaS MRR Breakeven Planner](https://www.qyqr.site/tools/saas-mrr-breakeven-planner) — Model monthly recurring revenue, churn, and breakeven timelines ([EN](https://www.qyqr.site/en/tools/saas-mrr-breakeven-planner)).
-- [Technical SEO Launch Checker](https://www.qyqr.site/tools/technical-seo-launch-checker) — Interactive pre-launch technical SEO & GEO readiness checklist ([EN](https://www.qyqr.site/en/tools/technical-seo-launch-checker)).
-- [AI Encryption Guide](https://www.qyqr.site/tools/ai-encryption) — Interactive reference on AI data privacy and encryption workflows ([EN](https://www.qyqr.site/en/tools/ai-encryption)).
+### 2. Curated Zero-Login Offline Browser Tools (`www.qyqr.site/en/tools`)
+Every flagship tool runs inside a `connect-src 'none'` network-isolated browser sandbox—no account, no server uploads, full English & Chinese support:
+
+| Category | Tool (English) | 中文版 | What it solves |
+| --- | --- | --- | --- |
+| **AI & LLM** | [LLM Token Counter](https://www.qyqr.site/en/tools/llm-token-counter) | [中文](https://www.qyqr.site/tools/llm-token-counter) | Estimate tokens, context % & cost across GPT-4o, Claude, Gemini & DeepSeek |
+| **AI & LLM** | [AI API Cost Calculator](https://www.qyqr.site/en/tools/ai-api-token-cost-calculator) | [中文](https://www.qyqr.site/tools/ai-api-token-cost-calculator) | Compare monthly/annual API budgets with prompt cache hit rates |
+| **Developer** | [Cron Expression Builder & UTC Converter](https://www.qyqr.site/en/tools/cron-expression-builder) | [中文](https://www.qyqr.site/tools/cron-expression-builder) | Build 5-field POSIX cron, preview next 5 runs & GitHub Actions UTC YAML |
+| **Developer** | [Unix Timestamp & Y2038 Converter](https://www.qyqr.site/en/tools/unix-timestamp-converter) | [中文](https://www.qyqr.site/tools/unix-timestamp-converter) | Auto-detect 10-digit s / 13-digit ms, world clocks & 32-bit Y2038 check |
+| **Developer** | [RFC 9562 UUID v7 / v4 & Password Generator](https://www.qyqr.site/en/tools/uuid-password-generator) | [中文](https://www.qyqr.site/tools/uuid-password-generator) | Local Web Crypto CSPRNG batch UUID v7/v4, API tokens & NIST entropy audit |
+| **Developer** | [Offline JWT Decoder & alg:none Inspector](https://www.qyqr.site/en/tools/jwt-decoder-inspector) | [中文](https://www.qyqr.site/tools/jwt-decoder-inspector) | Decode RFC 7519 header/payload offline with live `exp`/`iat` & security flags |
+| **Developer** | [JSON Formatter, Validator & Path Query](https://www.qyqr.site/en/tools/json-formatter-validator) | [中文](https://www.qyqr.site/tools/json-formatter-validator) | Format, minify, sort keys A–Z, validate RFC 8259 syntax & extract dot-paths |
+| **Developer** | [Regex Tester & Capture Group Playground](https://www.qyqr.site/en/tools/regex-tester-playground) | [中文](https://www.qyqr.site/tools/regex-tester-playground) | Test regex matches, `$1`/`$2` groups, replacements & copy JS/Python code |
+| **Developer** | [UTF-8 Base64, Base64URL & URL Codec](https://www.qyqr.site/en/tools/base64-url-encoder-decoder) | [中文](https://www.qyqr.site/tools/base64-url-encoder-decoder) | Lossless UTF-8 Base64, JWT Base64URL & `encodeURIComponent` with byte overhead |
+| **Developer** | [Offline Text, JSON & .env Diff Checker](https://www.qyqr.site/en/tools/diff-text-checker) | [中文](https://www.qyqr.site/tools/diff-text-checker) | Line-by-line LCS diff with ignore-whitespace/case & copyable unified patch |
+| **Finance** | [Compound Interest & DCA Calculator](https://www.qyqr.site/en/tools/compound-interest-calculator) | [中文](https://www.qyqr.site/tools/compound-interest-calculator) | Nominal vs inflation-adjusted real purchasing power projections |
+| **Finance** | [SaaS MRR Breakeven Planner](https://www.qyqr.site/en/tools/saas-mrr-breakeven-planner) | [中文](https://www.qyqr.site/tools/saas-mrr-breakeven-planner) | 12-month MRR curve, LTV, churn ceiling & AI variable cost margin |
+| **SEO & Web** | [SEO Domain Opportunity Scorer](https://www.qyqr.site/en/tools/seo-domain-opportunity-scorer) | [中文](https://www.qyqr.site/tools/seo-domain-opportunity-scorer) | Weighted 4-axis domain & keyword viability scoring |
+| **SEO & Web** | [Technical SEO & GEO Launch Checker](https://www.qyqr.site/en/tools/technical-seo-launch-checker) | [中文](https://www.qyqr.site/tools/technical-seo-launch-checker) | 8-point Google, Bing & AI Search pre-launch checklist |
 
 ### 3. Automated Bilingual SEO & GEO Research Hub (`seo.qyqr.site`)
 - Continuously screens newly surging search terms for supply gaps, filters noise, and publishes structured bilingual research guides and daily search digests.
@@ -90,44 +103,44 @@ Built directly from emerging search demand—no account required, runs directly 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
 | [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
-| [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
 | [clint eastwood movies](https://www.qyqr.site/trend/clint%20eastwood%20movies) | 1 | 1000%+ |
+| [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
 | [king movie collection](https://www.qyqr.site/trend/king%20movie%20collection) | 1 | 1000%+ |
-| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 10 | 1000%+ |
+| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 11 | 1000%+ |
 | [jarman impey](https://www.qyqr.site/trend/jarman%20impey) | 1 | 1000%+ |
-| [is today a bank holiday](https://www.qyqr.site/trend/is%20today%20a%20bank%20holiday) | 1 | 1000%+ |
 | [irandu vaanam](https://www.qyqr.site/trend/irandu%20vaanam) | 1 | 1000%+ |
 | [judith lefeber](https://www.qyqr.site/trend/judith%20lefeber) | 1 | 1000%+ |
 | [harry potter serie](https://www.qyqr.site/trend/harry%20potter%20serie) | 2 | 1000%+ |
+| [cliff booth](https://www.qyqr.site/trend/cliff%20booth) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
-| [AI 버블：风险情景对照与韩国市场影响](https://www.qyqr.site/tools/ai-f3cc754d) · [AI Bubble: Risk Scenario Comparison and Impact on the Korean Market](https://www.qyqr.site/en/tools/ai-f3cc754d) |
-| [《Reality》影评口碑对比（2026 泰卢固语电影）](https://www.qyqr.site/tools/reality-movie-review) · [Reality Movie Review Roundup (2026 Telugu Film)](https://www.qyqr.site/en/tools/reality-movie-review) |
-| [2027年RBA降息预测：四大行观点对比与月供情景](https://www.qyqr.site/tools/2027-rba-rate-cut-forecasts) · [2027 RBA Rate Cut Forecasts: Big Four Bank Views Compared with Monthly Repayment Scenarios](https://www.qyqr.site/en/tools/2027-rba-rate-cut-forecasts) |
-| [Neel Nanda 离开 Google DeepMind：人物、AI 安全观点与争议](https://www.qyqr.site/tools/neel-nanda-ai) · [Neel Nanda Leaves Google DeepMind: Profile, AI Safety Views, and Controversy](https://www.qyqr.site/en/tools/neel-nanda-ai) |
-| [2026 澳大利亚房价下跌影响测算](https://www.qyqr.site/tools/2026-house-price-drop) · [2026 Australian House Price Drop Impact Calculator](https://www.qyqr.site/en/tools/2026-house-price-drop) |
-| [오픈AI 近期动向与争议速览](https://www.qyqr.site/tools/ai-13ec27cb) · [OpenAI Recent Developments and Controversies at a Glance](https://www.qyqr.site/en/tools/ai-13ec27cb) |
-| [大模型 Token 计数器与上下文窗口测算器](https://www.qyqr.site/tools/llm-token-counter) · [LLM Token Counter &amp; Context Window Estimator](https://www.qyqr.site/en/tools/llm-token-counter) |
-| [Cron 定时任务表达式生成器与执行时间预览](https://www.qyqr.site/tools/cron-expression-builder) · [Cron Expression Generator &amp; Next 5 Runs Preview](https://www.qyqr.site/en/tools/cron-expression-builder) |
+| [Unix 时间戳转换器与全球多时区换算工具](https://www.qyqr.site/tools/unix-timestamp-converter) · [Unix Timestamp Converter, World Clock &amp; Y2038 Checker](https://www.qyqr.site/en/tools/unix-timestamp-converter) |
+| [Base64、Base64URL 与 URL 编解码转换器](https://www.qyqr.site/tools/base64-url-encoder-decoder) · [UTF-8 Base64, Base64URL &amp; URL Encoder / Decoder](https://www.qyqr.site/en/tools/base64-url-encoder-decoder) |
+| [UUID v4 / v7 与高强度随机密码批量生成器](https://www.qyqr.site/tools/uuid-password-generator) · [RFC 9562 UUID v7 &amp; v4 Generator + Strong Password Tool](https://www.qyqr.site/en/tools/uuid-password-generator) |
+| [在线文本、JSON 与配置文件 Diff 差异对比工具](https://www.qyqr.site/tools/diff-text-checker) · [Offline Text, JSON &amp; .env Config Diff Checker](https://www.qyqr.site/en/tools/diff-text-checker) |
 | [JSON 在线格式化、压缩、校验与路径查询台](https://www.qyqr.site/tools/json-formatter-validator) · [JSON Formatter, Validator, Minifier &amp; Key Path Inspector](https://www.qyqr.site/en/tools/json-formatter-validator) |
 | [正则表达式在线测试器、捕获组解析与模板库](https://www.qyqr.site/tools/regex-tester-playground) · [Regex Tester, Capture Group Inspector &amp; Cheat Sheet](https://www.qyqr.site/en/tools/regex-tester-playground) |
 | [复利投资与定投收益计算器（含通胀购买力折算）](https://www.qyqr.site/tools/compound-interest-calculator) · [Compound Interest &amp; DCA Investment Calculator (Inflation-Adjusted)](https://www.qyqr.site/en/tools/compound-interest-calculator) |
-| [JWT 令牌本地解码、声明解析与过期状态检查器](https://www.qyqr.site/tools/jwt-decoder-inspector) · [JWT Decoder, Claims Inspector &amp; Security Audit Tool](https://www.qyqr.site/en/tools/jwt-decoder-inspector) |
+| [大模型 Token 计数器与上下文窗口测算器](https://www.qyqr.site/tools/llm-token-counter) · [LLM Token Counter — GPT-4o, Claude, Gemini &amp; DeepSeek Estimator](https://www.qyqr.site/en/tools/llm-token-counter) |
+| [Cron 定时任务表达式生成器与执行时间预览](https://www.qyqr.site/tools/cron-expression-builder) · [Cron Expression Builder &amp; GitHub Actions UTC Converter](https://www.qyqr.site/en/tools/cron-expression-builder) |
+| [JWT 令牌本地解码、声明解析与过期状态检查器](https://www.qyqr.site/tools/jwt-decoder-inspector) · [Offline JWT Decoder &amp; alg:none Security Claims Inspector](https://www.qyqr.site/en/tools/jwt-decoder-inspector) |
+| [德国工资税（Lohnsteuer）月净收入对比](https://www.qyqr.site/tools/lohnsteuer) · [German Payroll Tax (Lohnsteuer) Monthly Net Income Comparison](https://www.qyqr.site/en/tools/lohnsteuer) |
+| [Won Currency：韩元与朝鲜元换算与区分](https://www.qyqr.site/tools/won-currency) · [Won Currency: Converting and Distinguishing Korean Won and North Korean Won](https://www.qyqr.site/en/tools/won-currency) |
 
-[Browse all 93 live tools (EN)](https://www.qyqr.site/en/tools) · [中文全部工具](https://www.qyqr.site/tools)
+[Browse all 21 live tools (EN)](https://www.qyqr.site/en/tools) · [中文全部工具](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
-| [Computer Searches Surge 1000% in Germany: What's Behind It](https://seo.qyqr.site/en/guides/computer-search-surge-germany-b12f8d7f8291) | computer搜索量暴涨1000%：德国人为何突然狂搜电脑 |
+| [Base64 vs Base64URL &amp; UTF-8 Encoding: Fixing btoa() Errors and JWT Padding](https://seo.qyqr.site/en/guides/base64-base64url-utf8-encoding-guide) | Base64、Base64URL 与 URL 编码实战：解决中文 btoa 报错与 JWT 填充坑 |
+| [Offline Text, JSON &amp; .env Diff Checker Guide: Compare Configs Without Leaks](https://seo.qyqr.site/en/guides/online-text-json-env-diff-guide) | 离线对比 .env 配置、JSON 与文案差异：为什么别把生产配置粘给云端 Diff 站？ |
+| [Unix Timestamp 10-Digit vs 13-Digit Guide: ISO 8601, Timezones &amp; Y2038](https://seo.qyqr.site/en/guides/unix-timestamp-y2038-timezone-guide) | Unix 时间戳 10 位与 13 位换算避坑：ISO 8601、多时区与 2038 年溢出指南 |
+| [RFC 9562 UUID v7 vs UUID v4: Why Database Primary Keys Are Moving to v7](https://seo.qyqr.site/en/guides/uuid-v7-vs-v4-rfc-9562-guide) | RFC 9562 UUID v7 对比 UUID v4：为什么数据库主键正在全面迁移到 v7？ |
 | [Regex Tester Playground: 3 Steps, 10 Minutes, Zero Guesswork](https://seo.qyqr.site/en/guides/regex-tester-playground-guide-e6b64faadd6e) | 正则测试器3大场景：零基础10分钟上手在线工具 |
-| [JWT Decoder Inspector: 3 Steps to Decode Locally](https://seo.qyqr.site/en/guides/jwt-decoder-inspector-guide-fc7602af5875) | JWT 解码器检查器：3步本地解码并查过期 |
-| [JSON Formatter Validator: 3 Pain Points Solved](https://seo.qyqr.site/en/guides/json-formatter-validator-local-3b0e401af563) | JSON 格式化校验工具：3大痛点一键解决 |
-| [LLM Token Counter: Size GPT-4o, Claude &amp; DeepSeek Prompts in 3 Seconds](https://seo.qyqr.site/en/guides/llm-token-counter-guide-0e795af932e6) | LLM Token 计数器：3 秒算清 GPT-4o、Claude 与 DeepSeek 的上下文占用 |
 
 ### Rising Search Opportunities & Multi-Surface Matrix
 
